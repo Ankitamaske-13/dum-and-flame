@@ -1,0 +1,91 @@
+{
+  "project": "DUM & FLAME",
+  "version": "1.0.0",
+  "notes": "All photographic assets are currently staged as optimized JPEGs in /assets/images/. For production, convert to WebP/AVIF and generate 9:16 mobile crops & MP4/WebM loops using the prompts in MEDIA_PROMPTS.md.",
+  "assets": [
+    {
+      "id": "sealed-handi",
+      "file": "/assets/images/sealed-handi.jpg",
+      "aspectRatio": "16:9",
+      "usage": ["Hero Initial State", "Our Craft Stage 04 (Seal)"],
+      "mobileTarget": "9:16 crop or portrait render"
+    },
+    {
+      "id": "biryani-open",
+      "file": "/assets/images/biryani-open.jpg",
+      "aspectRatio": "4:3",
+      "usage": ["Hero Exploded/Open State", "Signature Scene 01 (Biryani)", "Fullscreen Reveal", "Craft Stage 03 & 05"],
+      "mobileTarget": "9:16 vertical handi sequence"
+    },
+    {
+      "id": "butter-chicken",
+      "file": "/assets/images/butter-chicken.jpg",
+      "aspectRatio": "4:3",
+      "usage": ["Signature Scene 02 (Makhani)", "Menu Preview"],
+      "mobileTarget": "9:16 vertical copper bowl splash"
+    },
+    {
+      "id": "tandoori-chicken",
+      "file": "/assets/images/tandoori-chicken.jpg",
+      "aspectRatio": "16:9",
+      "usage": ["Signature Scene 03 (Tandoori)", "Tandoor Fire Panel 01", "Menu Preview"],
+      "mobileTarget": "9:16 vertical tandoor skewer"
+    },
+    {
+      "id": "seekh-kebab",
+      "file": "/assets/images/seekh-kebab.jpg",
+      "aspectRatio": "4:3",
+      "usage": ["Signature Scene 04 (Seekh)", "Tandoor Fire Panel 02", "Menu Preview"],
+      "mobileTarget": "9:16 vertical skewer"
+    },
+    {
+      "id": "paneer-tikka",
+      "file": "/assets/images/paneer-tikka.jpg",
+      "aspectRatio": "4:3",
+      "usage": ["Signature Scene 05 (Tikka)", "Tandoor Fire Panel 03", "Menu Preview"],
+      "mobileTarget": "9:16 vertical tikka"
+    },
+    {
+      "id": "dal-makhani",
+      "file": "/assets/images/dal-makhani.jpg",
+      "aspectRatio": "4:3",
+      "usage": ["Signature Scene 06 (Dal)", "Menu Preview"],
+      "mobileTarget": "9:16 overhead bowl"
+    },
+    {
+      "id": "garlic-naan",
+      "file": "/assets/images/garlic-naan.jpg",
+      "aspectRatio": "4:3",
+      "usage": ["Signature Scene 07 (Naan)", "Menu Preview"],
+      "mobileTarget": "9:16 vertical naan"
+    },
+    {
+      "id": "mango-lassi",
+      "file": "/assets/images/mango-lassi.jpg",
+      "aspectRatio": "4:3",
+      "usage": ["Signature Scene 08 (Lassi)", "Menu Preview"],
+      "mobileTarget": "9:16 tall glass splash"
+    },
+    {
+      "id": "ghee-pour",
+      "file": "/assets/images/ghee-pour.jpg",
+      "aspectRatio": "16:9",
+      "usage": ["Philosophy Section (Butter. Ghee. Patience.)", "Craft Stage 02 (Prepare)"],
+      "mobileTarget": "9:16 vertical ghee pour"
+    },
+    {
+      "id": "spices-table",
+      "file": "/assets/images/spices-table.jpg",
+      "aspectRatio": "16:9",
+      "usage": ["Craft Stage 01 (Source)", "Cinematic Footer"],
+      "mobileTarget": "9:16 overhead spices"
+    },
+    {
+      "id": "restaurant-interior",
+      "file": "/assets/images/restaurant-interior.jpg",
+      "aspectRatio": "16:9",
+      "usage": ["Dining Experience Section (Concept Visual)", "Reservation Left Panel", "Mobile Nav Backdrop"],
+      "mobileTarget": "9:16 interior push-in"
+    }
+  ]
+}

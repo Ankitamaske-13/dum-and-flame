@@ -1,0 +1,17 @@
+node_modules/
+dist/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Guest booking data
+server/data/
+
+# Local tooling and OS files
+.claude/
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

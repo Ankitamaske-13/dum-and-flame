@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #080808;
+  --bg-secondary: #151310;
+  --accent-gold: #D4A64A;
+  --accent-saffron: #F39432;
+  --text-ivory: #F5E8D0;
+  --accent-burnt: #8D3024;
+  --text-muted: #A39B8E;
+}
+
+html {
+  background-color: #080808;
+  color: #F5E8D0;
+  font-family: 'Manrope', sans-serif;
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: #080808;
+  overflow-x: hidden;
+}
+
+.oversized-food-title {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(3.5rem, 11vw, 14.5rem);
+  line-height: 0.86;
+  letter-spacing: -0.03em;
+}
+
+.editorial-rule {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(212, 166, 74, 0.45), rgba(212, 166, 74, 0.08));
+}
+
+/* Subtle Film Grain */
+.film-grain {
+  background-image: radial-gradient(rgba(245, 232, 208, 0.06) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080808;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 166, 74, 0.35);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 166, 74, 0.65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
